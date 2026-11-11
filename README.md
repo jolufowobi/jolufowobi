@@ -17,6 +17,11 @@ I hold CompTIA Security+ and I'm working toward CRISC.
 - Mapped GDPR, HIPAA and medical device obligations into one control set, ran a quality review that closed 13 findings, and prepared a board report.
 - [View Project](https://github.com/jolufowobi/iso27001-isms-foundation)
 
+### 🏦 Risk Assessment Framework Implementation | Financial Institution
+- Built a risk management framework for a US community bank after six operational, fraud, privacy and regulatory incidents: a 5×5 rating methodology, a risk management policy with 13 control statements, an SOP and reusable assessment templates.
+- Identified 37 risks across 8 departments in a register with automated ratings, a heat map, a dashboard and 8 validation rules, then briefed the Board on the top risks, decisions needed and a 12-month roadmap.
+- [View Project](https://github.com/jolufowobi/financial-institution-risk-assessment)
+
 ### 📜 Cybersecurity Risk Assessment and Treatment | Confidential Financial Data Exposure
 - Assessed a confidential financial data exposure: inherent and residual risk, likelihood and impact scoring, treatment plan, evidence requirements and risk register fields.
 - Flagged an overlap in the scoring matrix's risk bands and recommended clearer thresholds before the matrix is used for decisions.
@@ -36,13 +41,13 @@ I hold CompTIA Security+ and I'm working toward CRISC.
 
 ## 🛡️ Core Areas of Expertise
 
-**Risk and Compliance:** Cyber risk assessment, third-party risk management, risk registers and treatment, control gap analysis, regulatory obligation mapping, issue and remediation tracking
+**Risk and Compliance:** Cyber risk assessment, enterprise risk assessment, risk methodology design, third-party risk management, risk registers and treatment, control gap analysis, regulatory obligation mapping, issue and remediation tracking
 
-**Frameworks and Standards:** ISO/IEC 27001:2022 and Annex A, ISO/IEC 27002, NIST CSF 2.0, NIST SP 800-53, NIST RMF, SOC 2, PCI DSS, COBIT, COSO
+**Frameworks and Standards:** ISO/IEC 27001:2022 and Annex A, ISO/IEC 27002, ISO 31000, NIST CSF 2.0, NIST SP 800-53, NIST RMF, SOC 2, PCI DSS, COBIT, COSO
 
 **Information Security:** ISMS, security policies, standards and SOPs, identity and access management, least privilege and access reviews, vulnerability management, incident response, data protection
 
-**Regulation and Privacy:** GDPR, HIPAA, PIPEDA, OSFI B-10
+**Regulation and Privacy:** GDPR, HIPAA, PIPEDA, OSFI B-10, FFIEC, FDIC safety and soundness standards (12 CFR 364)
 
 **Reporting and Delivery:** Board and management reporting, KPIs and dashboards, stakeholder workshops, requirements analysis, change management
 
