@@ -17,6 +17,11 @@ I hold CompTIA Security+ and I'm working toward CRISC.
 - Mapped GDPR, HIPAA and medical device obligations into one control set, ran a quality review that closed 13 findings, and prepared a board report.
 - [View Project](https://github.com/jolufowobi/iso27001-isms-foundation)
 
+### 🔐 ISO/IEC 27001:2022 ISMS Implementation | SaaS Company
+- Built an ISMS from zero for a remote-first, AWS-hosted SaaS company starting at maturity Level 1: charter, scope, context, Clause 4–10 and Annex A gap assessments, a 36-asset register, a 31-risk register, a Statement of Applicability covering all 93 controls, and 16 policies.
+- Tracked Annex A implementation from 8.9% to 73.3% and cut Critical risks from 4 to 0, then reported a first internal audit with 15 findings and a corrective action register.
+- [View Project](https://github.com/jolufowobi/saas-iso27001-isms-implementation)
+
 ### 🏦 Risk Assessment Framework Implementation | Financial Institution
 - Built a risk management framework for a US community bank after six operational, fraud, privacy and regulatory incidents: a 5×5 rating methodology, a risk management policy with 13 control statements, an SOP and reusable assessment templates.
 - Identified 37 risks across 8 departments in a register with automated ratings, a heat map, a dashboard and 8 validation rules, then briefed the Board on the top risks, decisions needed and a 12-month roadmap.
