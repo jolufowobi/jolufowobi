@@ -4,7 +4,7 @@
 
 I'm a GRC and cyber risk professional with 7+ years in technology, including 5 years in technology risk and GRC consulting. My background spans GRC consulting, Big 4 technology consulting, financial services, business analysis and digital transformation.
 
-I build the governance side of security: ISO/IEC 27001:2022 ISMS foundations, information security policies and SOPs, risk registers, control gap analysis, third-party risk requirements and board reporting. I work with business and technology teams to turn security and compliance requirements into controls people can actually follow.
+I build the governance side of security: ISO/IEC 27001:2022 ISMS foundations, information security policies and SOPs, risk registers, control gap analysis, third-party risk management programmes and board reporting. I work with business and technology teams to turn security and compliance requirements into controls people can actually follow.
 
 I hold CompTIA Security+ and I'm working toward CRISC.
 
@@ -23,9 +23,13 @@ I hold CompTIA Security+ and I'm working toward CRISC.
 - [View Project](https://github.com/jolufowobi/saas-iso27001-isms-implementation)
 
 ### 🏦 Risk Assessment Framework Implementation | Financial Institution
-- Built a risk management framework for a US community bank after six operational, fraud, privacy and regulatory incidents: a 5×5 rating methodology, a risk management policy with 13 control statements, an SOP and reusable assessment templates.
+- Built a risk management framework for a regulated financial institution after six operational, fraud, privacy and regulatory incidents: a 5×5 rating methodology, a risk management policy with 13 control statements, an SOP and reusable assessment templates.
 - Identified 37 risks across 8 departments in a register with automated ratings, a heat map, a dashboard and 8 validation rules, then briefed the Board on the top risks, decisions needed and a 12-month roadmap.
 - [View Project](https://github.com/jolufowobi/financial-institution-risk-assessment)
+
+### 🤝 Third-Party Risk Management Programme | Healthcare Group
+- Designed and ran an end-to-end vendor management process across the full vendor lifecycle: current-state gap assessment, vendor intake, inventory and risk tiering of 31 vendors, a due diligence questionnaire and findings, and a contract clause library with SLAs and service credits.
+- Built onboarding and offboarding checklists and a vendor access standard, SLA scorecards, a vendor event triage log and incident escalation matrix aligned to 72-hour breach notification, a vendor management policy, an Excel risk dashboard and a Board report with the top five vendor risks and a 90-day roadmap.
 
 ### 📜 Cybersecurity Risk Assessment and Treatment | Confidential Financial Data Exposure
 - Assessed a confidential financial data exposure: inherent and residual risk, likelihood and impact scoring, treatment plan, evidence requirements and risk register fields.
@@ -46,7 +50,7 @@ I hold CompTIA Security+ and I'm working toward CRISC.
 
 ## 🛡️ Core Areas of Expertise
 
-**Risk and Compliance:** Cyber risk assessment, enterprise risk assessment, risk methodology design, third-party risk management, risk registers and treatment, control gap analysis, regulatory obligation mapping, issue and remediation tracking
+**Risk and Compliance:** Cyber risk assessment, enterprise risk assessment, risk methodology design, third-party and vendor risk management (tiering, due diligence, contract security terms, SLA monitoring, offboarding), risk registers and treatment, control gap analysis, regulatory obligation mapping, issue and remediation tracking
 
 **Frameworks and Standards:** ISO/IEC 27001:2022 and Annex A, ISO/IEC 27002, ISO 31000, NIST CSF 2.0, NIST SP 800-53, NIST RMF, SOC 2, PCI DSS, COBIT, COSO
 
