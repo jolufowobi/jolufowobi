@@ -50,11 +50,13 @@ I hold CompTIA Security+ and I'm working toward CRISC.
 
 ## 🛡️ Core Areas of Expertise
 
+**Governance:** ISMS design and implementation, information security policy and standard writing, SOPs and procedures, policy templates and master policy registers, governance structures and RACI, risk appetite statements, policy review and document control, Three Lines of Defence
+
 **Risk and Compliance:** Cyber risk assessment, enterprise risk assessment, risk methodology design, third-party and vendor risk management (tiering, due diligence, contract security terms, SLA monitoring, offboarding), risk registers and treatment, control gap analysis, regulatory obligation mapping, issue and remediation tracking
 
 **Frameworks and Standards:** ISO/IEC 27001:2022 and Annex A, ISO/IEC 27002, ISO 31000, NIST CSF 2.0, NIST SP 800-53, NIST RMF, SOC 2, PCI DSS, COBIT, COSO
 
-**Information Security:** ISMS, security policies, standards and SOPs, identity and access management, least privilege and access reviews, vulnerability management, incident response, data protection
+**Information Security:** Identity and access management, least privilege and access reviews, vulnerability management, incident response, data protection
 
 **Regulation and Privacy:** GDPR, HIPAA, PIPEDA, OSFI B-10, FFIEC, FDIC safety and soundness standards (12 CFR 364)
 
